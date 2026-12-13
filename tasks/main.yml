@@ -1,4 +1,4 @@
-#SPDX-License-Identifier: MIT-0
+# SPDX-License-Identifier: MIT-0
 ---
 # tasks file for vector-role
 - name: Ensure system user for Vector exists
@@ -51,7 +51,7 @@
 - name: Deploy Vector configuration
   tags: [config]
   ansible.builtin.template:
-    src: templates/vector/vector.toml.j2
+    src: vector.toml.j2
     dest: "{{ vector_config_dir }}/vector.toml"
     owner: vector
     group: vector
